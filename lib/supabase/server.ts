@@ -13,7 +13,6 @@ export async function createClient() {
         getAll() {
           return cookieStore.getAll();
         },
-
         setAll(cookiesToSet: {
           name: string;
           value: string;
