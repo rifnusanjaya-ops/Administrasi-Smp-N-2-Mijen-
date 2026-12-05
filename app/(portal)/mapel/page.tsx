@@ -1,0 +1,2 @@
+import {DataPage} from "@/components/data-page";
+export default function Page(){return <DataPage title="Mata Pelajaran" description="Kelola mata pelajaran sekolah." table="subjects" fields={[{key:"subject_name",label:"Nama Mata Pelajaran",required:true},{key:"subject_code",label:"Kode"}]} columns={["subject_code","subject_name"]}/>}

@@ -1,0 +1,1 @@
+export default function Page(){return <div className="rounded-2xl border bg-white p-6"><h1 className="text-2xl font-bold">Pengaturan Sekolah</h1><p className="mt-2 text-slate-500">Atur tahun ajaran aktif, semester, dan identitas sekolah melalui tabel school_settings di Supabase. Form pengaturan terpusat dapat dikembangkan sesuai alur kerja sekolah.</p></div>}

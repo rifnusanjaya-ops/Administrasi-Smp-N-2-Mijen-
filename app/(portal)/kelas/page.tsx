@@ -1,0 +1,2 @@
+import {DataPage} from "@/components/data-page";
+export default function Page(){return <DataPage title="Data Kelas" description="Kelola daftar kelas." table="classes" fields={[{key:"class_name",label:"Nama Kelas",required:true},{key:"homeroom_teacher",label:"Wali Kelas"}]} columns={["class_name","homeroom_teacher"]}/>}
